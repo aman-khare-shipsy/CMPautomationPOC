@@ -1,7 +1,7 @@
 {
     "compilerOptions": {
         "moduleResolution": "node",
-        "module": "commonjs",
+        "module": "ESNext",
         "target": "es2022",
         "lib": [
             "es2022",
@@ -13,7 +13,8 @@
             "expect-webdriverio",
             "@wdio/mocha-framework",
             "@wdio/appium-service",
-            "@wdio/visual-service"
+            "@wdio/visual-service",
+            "@wdio/globals"
         ],
         "skipLibCheck": true,
         "noEmit": true,
@@ -26,7 +27,7 @@
         "noFallthroughCasesInSwitch": true
     },
     "include": [
-        "test",
+        "tests/**/*.ts",
         "wdio.conf.ts"
     ]
 }

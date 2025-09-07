@@ -25,6 +25,7 @@ export const config: WebdriverIO.Config = {
     //
     specs: [
         // ToDo: define location for spec files here
+        "./src/tests/android/**/*.ts"
     ],
     // Patterns to exclude.
     exclude: [
@@ -53,12 +54,15 @@ export const config: WebdriverIO.Config = {
     // https://saucelabs.com/platform/platform-configurator
     //
     capabilities: [{
-        // capabilities for local Appium web tests on an Android Emulator
         platformName: 'Android',
-        browserName: 'Chrome',
-        'appium:deviceName': 'Android GoogleAPI Emulator',
-        'appium:platformVersion': '12.0',
-        'appium:automationName': 'UiAutomator2'
+        'appium:deviceName': 'Pixel_7_API_36',
+        'appium:platformVersion': '16.0',
+        'appium:automationName': 'UiAutomator2',
+        'appium:appPackage': 'com.shipsy.riderapp.demo',
+        'appium:appActivity': 'com.shipsy.dtdc.riderapp.ui.activities.SplashActivity',
+        'appium:noReset': true,
+        'appium:fullReset': false,
+        'appium:newCommandTimeout': 300
     }],
 
     //
